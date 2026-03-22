@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="toggle.css">
+         <script src="https://kit.fontawesome.com/7effb304fa.js" crossorigin="anonymous"></script>
+        <title>Toggle project</title>
+    </head>
+    <body>
+        <header class="header">
+            <div class="container">
+                <nav class="nav">
+                    <h2 class="logo">Kathie</h2>
+                    <button id="toggle" class="toggle-btn">
+                       <i class="fa-solid fa-moon"></i>
+                    </button>
+                </nav>
+            </div>
+        </header>
+
+        <!-----home section----->
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="left">
+                    <h1>Frontend Developer</h1>
+                    <p>I build clean and responsive websites using HTML, CSS, and JavaScript.</p>
+                    <a href="mailto:your@email.com" class="btn">Contact Me</a>
+
+                    <div class="socials">
+                         <a href="#"><i class="fa-brands fa-github"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div class="right">
+                    <img src="toggle images/home4.png">
+                </div>
+            </div>
+        </section>
+
+        <script>
+            const toggleBtn = document.getElementById("toggle");
+            toggleBtn.addEventListener("click", function(){
+                document.body.classList.toggle("dark");
+            })
+        </script>
+    </body>
+</html>

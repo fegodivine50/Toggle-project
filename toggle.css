@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px 0;
+}
+body{
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.logo{
+    color: red;
+    font-size: 28px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+.toggle-btn{
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    flex-shrink: 0;
+    color: red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease;
+    padding: 8px;
+}
+.toggle-btn:hover{
+    transform: scale(1.1);
+}
+/*------hero-------*/
+.hero{
+    padding: 60px 0;
+    min-height: 80vh;
+}
+.hero-container{
+    max-width: 1200px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    gap: 56px;
+}
+.left{
+    max-width: 420px;
+}
+.left h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+.left p {
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+.btn {
+  display: inline-block;
+  background: red;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-bottom: 20px;
+}
+.btn:hover {
+  transform: translateY(-3px);
+}
+.socials a {
+  margin-right: 15px;
+  font-size: 20px;
+  color: inherit;
+}
+.socials a:hover {
+  transform: translateY(-3px);
+}
+
+.right img {
+  width: 350px;
+  border-radius: 10px;
+}
+.right img:hover{
+    transform: scale(1.03);
+}
+body.dark{
+    background-color: #000;
+}
+body.dark h1,
+body.dark p,
+body.dark .socials a{
+    color: #fff;
+}
+body.dark .btn{
+    background-color: red;
+    color: #fff;
+}
+h1, p, a, .btn{
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
